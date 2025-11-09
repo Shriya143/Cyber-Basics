@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberBasics - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🧠 Cyber Quiz</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="password.html">Password Checker</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Question:</h2>
+      <p id="question">What should you do if you receive a suspicious email?</p>
+      <button onclick="checkAnswer(true)">Ignore it and report as spam</button>
+      <button onclick="checkAnswer(false)">Click and reply to verify</button>
+      <p id="feedback"></p>
+    </div>
+  </main>
+
+  <footer>© 2025 CyberBasics | Think Before You Click</footer>
+
+  <script>
+    function checkAnswer(correct) {
+      const feedback = document.getElementById("feedback");
+      if (correct) {
+        feedback.textContent = "✅ Correct! Never interact with suspicious emails.";
+        feedback.style.color = "lime";
+      } else {
+        feedback.textContent = "❌ Wrong! That’s how phishing works.";
+        feedback.style.color = "yellow";
+      }
+    }
+  </script>
+</body>
+</html>
